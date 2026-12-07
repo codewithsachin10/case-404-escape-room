@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" fill="none">
+  <defs>
+    <radialGradient id="sealGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#0B0E14" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="240" height="240" rx="28" fill="#0B0E14" />
+  <circle cx="120" cy="120" r="108" fill="url(#sealGlow)" />
+  <circle cx="120" cy="120" r="96" stroke="#10B981" stroke-width="4" stroke-dasharray="10 6" />
+  <circle cx="120" cy="120" r="82" stroke="#F59E0B" stroke-width="2" />
+  <path
+    d="M120 48L168 68V114C168 148 147 176 120 188C93 176 72 148 72 114V68L120 48Z"
+    fill="#141923"
+    stroke="#10B981"
+    stroke-width="3.5"
+  />
+  <path
+    d="M99 118L114 133L144 100"
+    stroke="#34D399"
+    stroke-width="7"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <text x="120" y="160" text-anchor="middle" fill="#F59E0B" font-family="monospace" font-size="11" font-weight="bold" letter-spacing="2">
+    IEEE LAB
+  </text>
+  <text x="120" y="214" text-anchor="middle" fill="#34D399" font-family="monospace" font-size="10" font-weight="bold" letter-spacing="2">
+    CASE #404 CLEARED
+  </text>
+</svg>
